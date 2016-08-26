@@ -1,0 +1,1 @@
+The wiki is _coming soon_ along with a complete overhaul into a Rails 5 engine incorporating automated REST endpoint generation.  Watch for progress [here](https://github.com/thebadmonkeydev/api_monkey/milestone/1).
